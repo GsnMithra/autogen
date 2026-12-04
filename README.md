@@ -1,4 +1,7 @@
-# autogen
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
+  <img alt="AutoGen: Multi-agent experiments with AutoGen and a local Llama 3 on Ollama." src=".github/readme/hero-light.svg">
+</picture>
 
 Experiments with [AutoGen](https://github.com/microsoft/autogen) multi-agent conversations running against a local Llama 3 model served by [Ollama](https://ollama.com).
 
